@@ -1,0 +1,19 @@
+console.log('Happy developing ✨')
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <title>La Savonnerie </title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+    <h1> La savonnerie Phocéenne </h1>
+    <section>
+        <h2> L'ouverture sur le Vieux-Port </h2>
+        <h3>Savons à l'huile d'olive</h3>
+        <h3 class="small-title">Savons à la lavande </h3>
+    </section>
+</main>
+</body>
+</html>
